@@ -88,7 +88,7 @@ CatBoostClassifier(
 ### 1. Clone
 
 ```bash
-git clone https://github.com/yourusername/agrosense-irrigation-ai.git
+git clone https://github.com/GauravRawat9/Agro-Sense-Irrigation-AI.git
 cd agrosense-irrigation-ai
 ```
 
